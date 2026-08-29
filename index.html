@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Offshore Career Opportunities</title>
+  <meta name="description" content="Explore offshore career opportunities and submit a job enquiry.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="nav">
+  <div class="brand">OFFSHORE<span>CAREERS</span></div>
+  <button class="menu" aria-label="Open menu">☰</button>
+  <nav>
+    <a href="#positions">Positions</a>
+    <a href="#requirements">Requirements</a>
+    <a class="nav-cta" href="#enquiry">Make an Enquiry</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">OFFSHORE CAREER OPPORTUNITIES</p>
+      <h1>Start your journey toward a career offshore.</h1>
+      <p class="lead">Explore available roles, understand typical requirements, and send an enquiry to learn more about verified openings.</p>
+      <div class="buttons">
+        <a class="button primary" href="#positions">View Positions</a>
+        <a class="button secondary" href="#enquiry">Make an Enquiry</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="rig-art">
+        <div class="sun"></div><div class="sea"></div>
+        <div class="platform"><i></i><i></i><i></i><b></b></div>
+      </div>
+      <div class="card-note"><strong>Safety first.</strong><br>Requirements vary by role and location.</div>
+    </div>
+  </section>
+
+  <section id="positions" class="section">
+    <div class="section-head">
+      <p class="eyebrow">OPPORTUNITIES</p>
+      <h2>Positions you can enquire about</h2>
+    </div>
+    <div class="grid">
+      <article class="role"><span>01</span><h3>Roustabout</h3><p>General offshore support and deck duties, subject to the employer's requirements.</p></article>
+      <article class="role"><span>02</span><h3>Deck Crew</h3><p>Support deck operations and material-handling activities where qualified.</p></article>
+      <article class="role"><span>03</span><h3>Materials Handler</h3><p>Assist with receiving, organizing and moving materials according to site procedures.</p></article>
+      <article class="role"><span>04</span><h3>Steward</h3><p>Support accommodation, housekeeping or catering operations where available.</p></article>
+      <article class="role"><span>05</span><h3>Floorhand</h3><p>Assist drilling-floor operations when the position and required qualifications are available.</p></article>
+      <article class="role"><span>06</span><h3>Other Roles</h3><p>Tell us what offshore position you're targeting and we'll note it in your enquiry.</p></article>
+    </div>
+  </section>
+
+  <section id="requirements" class="section dark">
+    <div>
+      <p class="eyebrow gold">BE PREPARED</p>
+      <h2>Common requirements</h2>
+      <p>Exact requirements depend on the employer, country, vessel or installation, and position.</p>
+    </div>
+    <ul class="checklist">
+      <li>Valid identification and work documents</li>
+      <li>Relevant training or certifications when required</li>
+      <li>Employer-required medical or fitness clearance</li>
+      <li>Relevant experience where the role requires it</li>
+      <li>Ability to follow offshore safety procedures</li>
+    </ul>
+  </section>
+
+  <section id="enquiry" class="section enquiry">
+    <div class="form-intro">
+      <p class="eyebrow">GET IN TOUCH</p>
+      <h2>Make an enquiry</h2>
+      <p>Complete the form and provide only information needed to discuss the opportunity. Do not send passwords, bank details or unnecessary identity documents.</p>
+    </div>
+    <form id="enquiryForm">
+      <label>Full name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Email<input name="email" type="email" required autocomplete="email"></label>
+      <label>Phone<input name="phone" maxlength="30" autocomplete="tel"></label>
+      <label>Country / location<input name="location" maxlength="80"></label>
+      <label>Position interested in
+        <select name="position">
+          <option>Roustabout</option><option>Deck Crew</option><option>Materials Handler</option>
+          <option>Steward</option><option>Floorhand</option><option>Other</option>
+        </select>
+      </label>
+      <label>Experience level
+        <select name="experience"><option>Entry level</option><option>Some experience</option><option>Experienced</option></select>
+      </label>
+      <label class="full">Message<textarea name="message" rows="5" maxlength="1000" placeholder="Tell us briefly what role you are looking for..."></textarea></label>
+      <div class="full consent"><label><input type="checkbox" required> I understand that an enquiry is not a job offer and that availability and requirements must be verified.</label></div>
+      <button class="button primary full" type="submit">Submit Enquiry</button>
+      <p id="formStatus" class="status full" role="status"></p>
+    </form>
+  </section>
+
+  <section class="notice">
+    <strong>Important:</strong> This website is an enquiry page, not a guarantee of employment. Never pay someone solely because a website claims a job is available. Verify the employer, role, location, requirements and any fees independently before making payments or sending sensitive documents.
+  </section>
+</main>
+
+<footer>
+  <div class="brand">OFFSHORE<span>CAREERS</span></div>
+  <p>© 2026 Offshore Careers. Replace this placeholder with your verified business/contact information.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
